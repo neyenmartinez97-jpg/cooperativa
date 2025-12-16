@@ -1,0 +1,20 @@
+{
+  "short_name": "Plan B",
+  "name": "Cooperativa Púrpura Plan B",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/4c1d95/ffffff?text=PLAN+B",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/4c1d95/ffffff?text=PLAN+B",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4c1d95",
+  "background_color": "#ffffff"
+}
